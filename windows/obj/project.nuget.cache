@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "It6C2Ezl52I=",
+  "success": true,
+  "projectFilePath": "F:\\Rahul\\project 1\\windows\\UMBRA.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.34\\microsoft.net.illink.tasks.8.0.34.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.web.webview2\\1.0.2903.40\\microsoft.web.webview2.1.0.2903.40.nupkg.sha512"
+  ],
+  "logs": []
+}
