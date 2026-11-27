@@ -1,0 +1,25 @@
+﻿# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors & IDEs
+.vscode/
+.vs/
+.idea/
+*.swp
+*.swo
+*.user
+
+# .NET / Windows EXE & MSIX build artifacts
+windows/bin/
+windows/obj/
+windows/dist/
+windows/.sdk-tools/
+*.msix
+*.appx
+*.pfx
+*.cer
+
+# Logs & temporary files
+*.log
